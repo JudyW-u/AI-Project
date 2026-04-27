@@ -25,6 +25,9 @@ engine.cpp/.exact_cache/
 engine.cpp/run_history.json
 ui.py/engine_opt_v2
 
+# Local run metadata (machine-specific paths)
+ui.py/run_history.json
+
 # Large generated outputs (keep them local unless you intentionally want them in git)
 ui.py/*.txt
 
