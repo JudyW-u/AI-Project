@@ -1,0 +1,12 @@
+.git
+.DS_Store
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+.pytest_cache
+
+# Local generated artifacts (not needed in image)
+ui.py/web_runs
+ui.py/*.txt

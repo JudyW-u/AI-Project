@@ -1,0 +1,23 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local venv (do not commit)
+.venv/
+
+# Local web run artifacts
+ui.py/web_runs/
+
+# Auto-built engine binary (rebuilt on machine)
+ui.py/engine_autobuild
+ui.py/engine_autobuild.exe
+
+# Large generated outputs (keep them local unless you intentionally want them in git)
+ui.py/*.txt
+
+# PDFs / binaries not needed for deployment
+*.pdf
